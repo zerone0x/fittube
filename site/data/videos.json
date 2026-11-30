@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T19:46:08Z",
+ "generated_at": "2026-11-30T20:50:09Z",
  "sources": [
   "bodyweightfitness",
   "Fitness",
@@ -555,8 +555,8 @@
    "score": 86.3,
    "first_seen": "2022-07-06",
    "subreddits": [
-    "weightroom",
-    "xxfitness"
+    "xxfitness",
+    "weightroom"
    ],
    "comments": [
     {
@@ -1975,8 +1975,8 @@
    "score": 70.0,
    "first_seen": "2021-01-05",
    "subreddits": [
-    "StrongerByScience",
     "xxfitness",
+    "StrongerByScience",
     "flexibility"
    ],
    "comments": [
@@ -2100,8 +2100,8 @@
    "score": 67.8,
    "first_seen": "2017-01-17",
    "subreddits": [
-    "weightroom",
     "bodyweightfitness",
+    "weightroom",
     "Fitness"
    ],
    "comments": [
@@ -2283,6 +2283,58 @@
     }
    ],
    "summary": "Alan Thrall explains how to perform the barbell overhead press, with form guidance for fixing technique issues."
+  },
+  {
+   "id": "d6V2Exzb324",
+   "title": "Learn How to Increase Your Flexibility - Wall Extensions",
+   "channel": "GymnasticBodies",
+   "thumbnail": "https://i.ytimg.com/vi/d6V2Exzb324/hqdefault.jpg",
+   "recommenders": 2,
+   "score": 66.3,
+   "first_seen": "2015-07-30",
+   "subreddits": [
+    "fitness30plus",
+    "bodyweightfitness"
+   ],
+   "comments": [
+    {
+     "text": "After a couple years of herniated disc rehab, I'm celebrating a year of consistent lifting at 35 years old. — In celebration of my first year of consistent barbell training, I thought I'd make a post about my experience of lifting post injury. Background/Stats I'm a 35yo male…",
+     "score": 50,
+     "permalink": "https://www.reddit.com/r/fitness30plus/comments/6n3shm/"
+    }
+   ],
+   "timestamps": [],
+   "tags": {
+    "body": [
+     "shoulders",
+     "back",
+     "upper"
+    ],
+    "equipment": [
+     "none"
+    ],
+    "goal": [
+     "mobility",
+     "skill"
+    ],
+    "level": "beginner",
+    "type": "tutorial"
+   },
+   "sources": [
+    {
+     "kind": "wiki",
+     "subreddit": "bodyweightfitness",
+     "path": "/wiki/move/phase1",
+     "url": "https://www.reddit.com/r/bodyweightfitness/wiki/move/phase1"
+    },
+    {
+     "kind": "post",
+     "subreddit": "fitness30plus",
+     "url": "https://www.reddit.com/r/fitness30plus/comments/6n3shm/",
+     "score": 50
+    }
+   ],
+   "summary": "GymnasticBodies tutorial on wall extensions, an exercise for improving flexibility."
   },
   {
    "id": "HhEqFa9lT80",
@@ -2478,6 +2530,99 @@
     }
    ],
    "summary": "Explains the slow jogging approach to natural running, covering the science behind it and its benefits for weight loss, health and running performance."
+  },
+  {
+   "id": "Av3LO2GwpAk",
+   "title": "Squats Part 1: Fold-Ability and Proportions",
+   "channel": "PersonalTrainingdotcom",
+   "thumbnail": "https://i.ytimg.com/vi/Av3LO2GwpAk/hqdefault.jpg",
+   "recommenders": 5,
+   "score": 64.0,
+   "first_seen": "2021-11-27",
+   "subreddits": [
+    "naturalbodybuilding",
+    "Fitness",
+    "weightroom",
+    "xxfitness"
+   ],
+   "comments": [
+    {
+     "text": "I spam this video to people struggling with squats. It was a real eureka thing for me. Having said that, for bodybuilding squats are entirely optional. I do exclusively ssb and walking lunges these days.",
+     "score": 7,
+     "permalink": "https://www.reddit.com/r/naturalbodybuilding/comments/1xj07b3/_/19ruso0k3awaq/"
+    },
+    {
+     "text": "I found this quite helpful",
+     "score": 4,
+     "permalink": "https://www.reddit.com/r/xxfitness/comments/r3cvet/_/hmb434s/"
+    },
+    {
+     "text": "I posted this a couple of days ago but mods took it down and thought it would be better here: 'Body proportions as determinents for lift form/stance/variants - what are some of r/weightroom's insights?' tl;dr this topic has been discussed in good detail about squats and…",
+     "score": 3,
+     "permalink": "https://www.reddit.com/r/weightroom/comments/199i49f/_/kigb7nj/"
+    },
+    {
+     "text": "Excellent video that discusses how different body types reflect how you can do squats - https://www.youtube.com/watch?v=Av3LO2GwpAk",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=32191517",
+     "site": "news.ycombinator.com"
+    }
+   ],
+   "timestamps": [],
+   "tags": {
+    "body": [
+     "lower",
+     "legs",
+     "hips"
+    ],
+    "equipment": [
+     "barbell"
+    ],
+    "goal": [
+     "strength",
+     "skill"
+    ],
+    "level": "any",
+    "type": "explainer"
+   },
+   "sources": [
+    {
+     "kind": "comment",
+     "subreddit": "naturalbodybuilding"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "Fitness"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "weightroom"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "xxfitness"
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=32191517",
+     "score": null,
+     "needs_llm_check": true
+    }
+   ],
+   "source_stats": {
+    "reddit": {
+     "recommenders": 4,
+     "sum_score": 15.4,
+     "first_seen": "2021-11-27"
+    },
+    "hn": {
+     "recommenders": 1,
+     "sum_score": 0.0
+    }
+   },
+   "needs_llm_check": false,
+   "summary": "Explains how individual body proportions and hip 'fold-ability' affect squat stance and form, helping lifters who struggle with squatting find a position that suits their build."
   },
   {
    "id": "7FF6VLej_bY",
@@ -3578,74 +3723,6 @@
     }
    ],
    "summary": "Alan Thrall explains what to do after a back injury."
-  },
-  {
-   "id": "Av3LO2GwpAk",
-   "title": "Squats Part 1: Fold-Ability and Proportions",
-   "channel": "PersonalTrainingdotcom",
-   "thumbnail": "https://i.ytimg.com/vi/Av3LO2GwpAk/hqdefault.jpg",
-   "recommenders": 4,
-   "score": 54.0,
-   "first_seen": "2021-11-27",
-   "subreddits": [
-    "naturalbodybuilding",
-    "Fitness",
-    "weightroom",
-    "xxfitness"
-   ],
-   "comments": [
-    {
-     "text": "I spam this video to people struggling with squats. It was a real eureka thing for me. Having said that, for bodybuilding squats are entirely optional. I do exclusively ssb and walking lunges these days.",
-     "score": 7,
-     "permalink": "https://www.reddit.com/r/naturalbodybuilding/comments/1xj07b3/_/19ruso0k3awaq/"
-    },
-    {
-     "text": "I found this quite helpful",
-     "score": 4,
-     "permalink": "https://www.reddit.com/r/xxfitness/comments/r3cvet/_/hmb434s/"
-    },
-    {
-     "text": "I posted this a couple of days ago but mods took it down and thought it would be better here: 'Body proportions as determinents for lift form/stance/variants - what are some of r/weightroom's insights?' tl;dr this topic has been discussed in good detail about squats and…",
-     "score": 3,
-     "permalink": "https://www.reddit.com/r/weightroom/comments/199i49f/_/kigb7nj/"
-    }
-   ],
-   "timestamps": [],
-   "tags": {
-    "body": [
-     "lower",
-     "legs",
-     "hips"
-    ],
-    "equipment": [
-     "barbell"
-    ],
-    "goal": [
-     "strength",
-     "skill"
-    ],
-    "level": "any",
-    "type": "explainer"
-   },
-   "sources": [
-    {
-     "kind": "comment",
-     "subreddit": "naturalbodybuilding"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "Fitness"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "weightroom"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "xxfitness"
-    }
-   ],
-   "summary": "Explains how individual body proportions and hip 'fold-ability' affect squat stance and form, helping lifters who struggle with squatting find a position that suits their build."
   },
   {
    "id": "rxD321l2svE",
@@ -4890,102 +4967,6 @@
    "summary": "Short tutorial on performing the standing pike stretch to get more out of it."
   },
   {
-   "id": "-ZX1QMTdAC4",
-   "title": "Don't Go In the Pain Cave | Feat. Kelly Starrett | Ep. 2 | MobilityWOD",
-   "channel": "The Ready State",
-   "thumbnail": "https://i.ytimg.com/vi/-ZX1QMTdAC4/hqdefault.jpg",
-   "recommenders": 4,
-   "score": 49.7,
-   "first_seen": "2013-08-28",
-   "subreddits": [
-    "flexibility",
-    "bodyweightfitness",
-    "weightroom"
-   ],
-   "comments": [
-    {
-     "text": "Dude u gotta do the couch-stretch. I've started doing it for 2 minutes. TWO MINUTES EACH SIDE. I put a timer on and just DO IT. It's really, really incredible, and much needed. Here you go: http://youtu.be/-ZX1QMTdAC4?t=2m6s",
-     "score": 3,
-     "permalink": "https://www.reddit.com/r/bodyweightfitness/comments/1tj73f/_/ce8yvxn/"
-    },
-    {
-     "text": "See a physio. Stretching MAY cause more problems if your issue is in the joint. What worked for me: Couch stretch for hip flexors and quads Lying glute stretch Squatting adductor stretch Hamstring stretch against wall - you'll probably have to ease into this one as most…",
-     "score": 1,
-     "permalink": "https://www.reddit.com/r/weightroom/comments/1sjus2/_/cdybaiz/"
-    },
-    {
-     "text": "Try the couch stretch, here's a video as well. It hurts...",
-     "score": 1,
-     "permalink": "https://www.reddit.com/r/flexibility/comments/7j3v62/_/dr3i6lt/"
-    },
-    {
-     "text": "If you sit all day the couch stretch [1] helps a lot to undo the shortening in your hip flexors. 2 min a day each side. Really painful if you sit a lot. Kelly Starrett has a lot of great information about mobility. [1]…",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=6291682",
-     "site": "news.ycombinator.com"
-    }
-   ],
-   "timestamps": [
-    {
-     "t": 126,
-     "label": ""
-    },
-    {
-     "t": 140,
-     "label": "Couch stretch"
-    }
-   ],
-   "tags": {
-    "body": [
-     "hips",
-     "legs"
-    ],
-    "equipment": [
-     "none"
-    ],
-    "goal": [
-     "mobility",
-     "rehab"
-    ],
-    "level": "any",
-    "type": "explainer"
-   },
-   "sources": [
-    {
-     "kind": "comment",
-     "subreddit": "flexibility"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "bodyweightfitness"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "weightroom"
-    },
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=6291682",
-     "score": null,
-     "needs_llm_check": false
-    }
-   ],
-   "source_stats": {
-    "reddit": {
-     "recommenders": 3,
-     "sum_score": 6.0,
-     "first_seen": "2013-12-10"
-    },
-    "hn": {
-     "recommenders": 1,
-     "sum_score": 0.0
-    }
-   },
-   "needs_llm_check": false,
-   "summary": "Kelly Starrett's MobilityWOD episode on not pushing through the pain cave in mobility work."
-  },
-  {
    "id": "lshRFK-7QOE",
    "title": "Tonal Smart Home Gym Review: The TRUTH After 6 Months",
    "channel": "Garage Gym Reviews",
@@ -5545,6 +5526,54 @@
     }
    ],
    "summary": "Teaches how to progress to a first pull-up, using negatives and a progression system, then build up to more reps."
+  },
+  {
+   "id": "UF1CxxOwZEs",
+   "title": "Boss of Bosses IV, Day 1",
+   "channel": "Dan Green Powerlifter",
+   "thumbnail": "https://i.ytimg.com/vi/UF1CxxOwZEs/hqdefault.jpg",
+   "recommenders": 2,
+   "score": 45.1,
+   "first_seen": "2017-08-21",
+   "subreddits": [
+    "powerlifting"
+   ],
+   "comments": [
+    {
+     "text": "Boss of Bosses IV free live stream announcement — Boss of Bosses IV is this week! Friday 8/25 is the open day, Saturday 8/26 is by invitation. Lifting starts at 9am PDT both days. Both days feature a single platform. This meet is sanctioned under Kirill Sarychev's WRPF, and…",
+     "score": 158,
+     "permalink": "https://www.reddit.com/r/powerlifting/comments/6v4hau/"
+    },
+    {
+     "text": "Boss of Bosses is LIVE — BoB IV Day 1",
+     "score": 70,
+     "permalink": "https://www.reddit.com/r/powerlifting/comments/6vzu17/"
+    }
+   ],
+   "timestamps": [],
+   "tags": {
+    "goal": [],
+    "body": [],
+    "equipment": [
+     "barbell"
+    ],
+    "level": "any",
+    "type": "tutorial"
+   },
+   "sources": [
+    {
+     "kind": "post",
+     "subreddit": "powerlifting",
+     "url": "https://www.reddit.com/r/powerlifting/comments/6v4hau/",
+     "score": 158
+    },
+    {
+     "kind": "post",
+     "subreddit": "powerlifting",
+     "url": "https://www.reddit.com/r/powerlifting/comments/6vzu17/",
+     "score": 70
+    }
+   ]
   },
   {
    "id": "O35vXaT9CRc",
@@ -11051,8 +11080,8 @@
    "score": 40.0,
    "first_seen": "2018-07-26",
    "subreddits": [
-    "flexibility",
-    "Posture"
+    "Posture",
+    "flexibility"
    ],
    "comments": [],
    "timestamps": [
@@ -11994,45 +12023,6 @@
     }
    ],
    "summary": "A demonstration of the pancake good morning, a bodyweight hip and hamstring flexibility drill."
-  },
-  {
-   "id": "d6V2Exzb324",
-   "title": "Learn How to Increase Your Flexibility - Wall Extensions",
-   "channel": "GymnasticBodies",
-   "thumbnail": "https://i.ytimg.com/vi/d6V2Exzb324/hqdefault.jpg",
-   "recommenders": 1,
-   "score": 40.0,
-   "first_seen": "2015-07-30",
-   "subreddits": [
-    "bodyweightfitness"
-   ],
-   "comments": [],
-   "timestamps": [],
-   "tags": {
-    "body": [
-     "shoulders",
-     "back",
-     "upper"
-    ],
-    "equipment": [
-     "none"
-    ],
-    "goal": [
-     "mobility",
-     "skill"
-    ],
-    "level": "beginner",
-    "type": "tutorial"
-   },
-   "sources": [
-    {
-     "kind": "wiki",
-     "subreddit": "bodyweightfitness",
-     "path": "/wiki/move/phase1",
-     "url": "https://www.reddit.com/r/bodyweightfitness/wiki/move/phase1"
-    }
-   ],
-   "summary": "GymnasticBodies tutorial on wall extensions, an exercise for improving flexibility."
   },
   {
    "id": "d8AAPcYxPo8",
@@ -15169,6 +15159,77 @@
     }
    ],
    "summary": "Emmet Louis demonstrates using horse stance as a way to work on flexibility and strength for side splits."
+  },
+  {
+   "id": "-ZX1QMTdAC4",
+   "title": "Don't Go In the Pain Cave | Feat. Kelly Starrett | Ep. 2 | MobilityWOD",
+   "channel": "The Ready State",
+   "thumbnail": "https://i.ytimg.com/vi/-ZX1QMTdAC4/hqdefault.jpg",
+   "recommenders": 3,
+   "score": 39.7,
+   "first_seen": "2013-12-10",
+   "subreddits": [
+    "flexibility",
+    "bodyweightfitness",
+    "weightroom"
+   ],
+   "comments": [
+    {
+     "text": "Dude u gotta do the couch-stretch. I've started doing it for 2 minutes. TWO MINUTES EACH SIDE. I put a timer on and just DO IT. It's really, really incredible, and much needed. Here you go: http://youtu.be/-ZX1QMTdAC4?t=2m6s",
+     "score": 3,
+     "permalink": "https://www.reddit.com/r/bodyweightfitness/comments/1tj73f/_/ce8yvxn/"
+    },
+    {
+     "text": "See a physio. Stretching MAY cause more problems if your issue is in the joint. What worked for me: Couch stretch for hip flexors and quads Lying glute stretch Squatting adductor stretch Hamstring stretch against wall - you'll probably have to ease into this one as most…",
+     "score": 1,
+     "permalink": "https://www.reddit.com/r/weightroom/comments/1sjus2/_/cdybaiz/"
+    },
+    {
+     "text": "Try the couch stretch, here's a video as well. It hurts...",
+     "score": 1,
+     "permalink": "https://www.reddit.com/r/flexibility/comments/7j3v62/_/dr3i6lt/"
+    }
+   ],
+   "timestamps": [
+    {
+     "t": 126,
+     "label": ""
+    },
+    {
+     "t": 140,
+     "label": "Couch stretch"
+    }
+   ],
+   "tags": {
+    "body": [
+     "hips",
+     "legs"
+    ],
+    "equipment": [
+     "none"
+    ],
+    "goal": [
+     "mobility",
+     "rehab"
+    ],
+    "level": "any",
+    "type": "explainer"
+   },
+   "sources": [
+    {
+     "kind": "comment",
+     "subreddit": "flexibility"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "bodyweightfitness"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "weightroom"
+    }
+   ],
+   "summary": "Kelly Starrett's MobilityWOD episode on not pushing through the pain cave in mobility work."
   },
   {
    "id": "C89EKtI8a3o",
@@ -19514,92 +19575,6 @@
     }
    ],
    "summary": "Ido Portal demonstrates shrimp squat progressions, with beginner and intermediate variations of this single-leg bodyweight squat exercise."
-  },
-  {
-   "id": "k1luKAS_Xcg",
-   "title": "Find your primal posture and sit without back pain: Esther Gokhale at TEDxStanford",
-   "channel": "TEDx Talks",
-   "thumbnail": "https://i.ytimg.com/vi/k1luKAS_Xcg/hqdefault.jpg",
-   "recommenders": 3,
-   "score": 30.0,
-   "first_seen": "2016-07-26",
-   "subreddits": [],
-   "comments": [
-    {
-     "text": "https://www.youtube.com/watch?v=k1luKAS_Xcg I found this Ted talk helped me with some lower back and leg issues. I don't do exactly what she demonstrates in the video, but I find focusing on the 'tail out' posture helps a lot. Also regular breaks and going for walks.",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=18336159",
-     "site": "news.ycombinator.com"
-    },
-    {
-     "text": "I haven't read all the other comments so not sure if this has been mentioned already. The modern concepts of posture may be wrong. I have a curved butt to shoulder area. It makes me look somewhat duck like. However, I never have any back aches etc. I know of people who are…",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=12167648",
-     "site": "news.ycombinator.com"
-    },
-    {
-     "text": "Physical therapy helps. Check this out https://youtu.be/n9CDhcVTAdc and https://youtu.be/k1luKAS_Xcg (I only started paying attention after my emergency back surgery)",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=49838343",
-     "site": "news.ycombinator.com"
-    }
-   ],
-   "timestamps": [
-    {
-     "t": 224,
-     "label": "",
-     "site": "news.ycombinator.com"
-    }
-   ],
-   "tags": {
-    "body": [
-     "back",
-     "hips"
-    ],
-    "equipment": [
-     "none"
-    ],
-    "goal": [
-     "rehab"
-    ],
-    "level": "any",
-    "type": "explainer"
-   },
-   "sources": [
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=49838343",
-     "score": null,
-     "needs_llm_check": false
-    },
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=18336159",
-     "score": null,
-     "needs_llm_check": false
-    },
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=12167648",
-     "score": null,
-     "needs_llm_check": false
-    }
-   ],
-   "source_stats": {
-    "reddit": {
-     "recommenders": 0,
-     "sum_score": 0.0
-    },
-    "hn": {
-     "recommenders": 3,
-     "sum_score": 0.0
-    }
-   },
-   "needs_llm_check": false,
-   "summary": "TEDx talk by Esther Gokhale on posture and sitting to avoid back pain."
   },
   {
    "id": "niKD6byONtM",
@@ -30658,6 +30633,12 @@
    "subreddits": [],
    "comments": [
     {
+     "text": "A while back someone on HN recommended Sivananda Yoga. The first part of it includes some breathing exercises. I was suffering from repeated flu-like symptoms, sinus, etc since the beginning of this year. I had some difficulty breathing and actually had to get tested for corona…",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=23277157",
+     "site": "news.ycombinator.com"
+    },
+    {
      "text": "Lot of people tend to have respiratory failure before situation gets worrisome and breath exercises are a definite way to help your body do what a ventilator does In yoga asanas, there are few breathing exercises that existed in ancient India and I myself can attest to it that…",
      "score": null,
      "permalink": "https://news.ycombinator.com/item?id=22659990",
@@ -30702,6 +30683,13 @@
     {
      "kind": "hn",
      "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=23277157",
+     "score": null,
+     "needs_llm_check": false
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
      "url": "https://news.ycombinator.com/item?id=22659990",
      "score": null,
      "needs_llm_check": false
@@ -30719,6 +30707,79 @@
    },
    "needs_llm_check": false,
    "summary": "A 90-minute follow-along Sivananda yoga class that opens with breathing exercises and continues through yoga postures."
+  },
+  {
+   "id": "k1luKAS_Xcg",
+   "title": "Find your primal posture and sit without back pain: Esther Gokhale at TEDxStanford",
+   "channel": "TEDx Talks",
+   "thumbnail": "https://i.ytimg.com/vi/k1luKAS_Xcg/hqdefault.jpg",
+   "recommenders": 2,
+   "score": 20.0,
+   "first_seen": "2016-07-26",
+   "subreddits": [],
+   "comments": [
+    {
+     "text": "I haven't read all the other comments so not sure if this has been mentioned already. The modern concepts of posture may be wrong. I have a curved butt to shoulder area. It makes me look somewhat duck like. However, I never have any back aches etc. I know of people who are…",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=12167648",
+     "site": "news.ycombinator.com"
+    },
+    {
+     "text": "Physical therapy helps. Check this out https://youtu.be/n9CDhcVTAdc and https://youtu.be/k1luKAS_Xcg (I only started paying attention after my emergency back surgery)",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=49838343",
+     "site": "news.ycombinator.com"
+    }
+   ],
+   "timestamps": [
+    {
+     "t": 224,
+     "label": "",
+     "site": "news.ycombinator.com"
+    }
+   ],
+   "tags": {
+    "body": [
+     "back",
+     "hips"
+    ],
+    "equipment": [
+     "none"
+    ],
+    "goal": [
+     "rehab"
+    ],
+    "level": "any",
+    "type": "explainer"
+   },
+   "sources": [
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=49838343",
+     "score": null,
+     "needs_llm_check": false
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=12167648",
+     "score": null,
+     "needs_llm_check": false
+    }
+   ],
+   "source_stats": {
+    "reddit": {
+     "recommenders": 0,
+     "sum_score": 0.0
+    },
+    "hn": {
+     "recommenders": 2,
+     "sum_score": 0.0
+    }
+   },
+   "needs_llm_check": false,
+   "summary": "TEDx talk by Esther Gokhale on posture and sitting to avoid back pain."
   },
   {
    "id": "l8c9BPtwXMs",
