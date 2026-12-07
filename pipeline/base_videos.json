@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:50:09Z",
+ "generated_at": "2026-12-07T21:12:51Z",
  "sources": [
   "bodyweightfitness",
   "Fitness",
@@ -1799,8 +1799,8 @@
    "score": 73.2,
    "first_seen": "2018-07-26",
    "subreddits": [
-    "Posture",
-    "flexibility"
+    "flexibility",
+    "Posture"
    ],
    "comments": [
     {
@@ -2908,95 +2908,6 @@
    ]
   },
   {
-   "id": "Av3LO2GwpAk",
-   "title": "Squats Part 1: Fold-Ability and Proportions",
-   "channel": "PersonalTrainingdotcom",
-   "thumbnail": "https://i.ytimg.com/vi/Av3LO2GwpAk/hqdefault.jpg",
-   "recommenders": 5,
-   "score": 64.0,
-   "first_seen": "2021-11-27",
-   "subreddits": [
-    "naturalbodybuilding",
-    "Fitness",
-    "weightroom",
-    "xxfitness"
-   ],
-   "comments": [
-    {
-     "text": "I spam this video to people struggling with squats. It was a real eureka thing for me. Having said that, for bodybuilding squats are entirely optional. I do exclusively ssb and walking lunges these days.",
-     "score": 7,
-     "permalink": "https://www.reddit.com/r/naturalbodybuilding/comments/1xj07b3/_/19ruso0k3awaq/"
-    },
-    {
-     "text": "I found this quite helpful",
-     "score": 4,
-     "permalink": "https://www.reddit.com/r/xxfitness/comments/r3cvet/_/hmb434s/"
-    },
-    {
-     "text": "I posted this a couple of days ago but mods took it down and thought it would be better here: 'Body proportions as determinents for lift form/stance/variants - what are some of r/weightroom's insights?' tl;dr this topic has been discussed in good detail about squats and…",
-     "score": 3,
-     "permalink": "https://www.reddit.com/r/weightroom/comments/199i49f/_/kigb7nj/"
-    },
-    {
-     "text": "Excellent video that discusses how different body types reflect how you can do squats - https://www.youtube.com/watch?v=Av3LO2GwpAk",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=32191517",
-     "site": "news.ycombinator.com"
-    }
-   ],
-   "timestamps": [],
-   "tags": {
-    "goal": [
-     "strength",
-     "hypertrophy"
-    ],
-    "body": [
-     "lower",
-     "legs"
-    ],
-    "equipment": [],
-    "level": "any",
-    "type": "explainer"
-   },
-   "sources": [
-    {
-     "kind": "comment",
-     "subreddit": "naturalbodybuilding"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "Fitness"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "weightroom"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "xxfitness"
-    },
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=32191517",
-     "score": null,
-     "needs_llm_check": true
-    }
-   ],
-   "source_stats": {
-    "reddit": {
-     "recommenders": 4,
-     "sum_score": 15.4,
-     "first_seen": "2021-11-27"
-    },
-    "hn": {
-     "recommenders": 1,
-     "sum_score": 0.0
-    }
-   },
-   "needs_llm_check": false
-  },
-  {
    "id": "7FF6VLej_bY",
    "title": "Squat Form For Your Anatomy [Perfect Depth Stance And Width]",
    "channel": "Squat University",
@@ -4014,6 +3925,70 @@
     {
      "kind": "comment",
      "subreddit": "kettlebell"
+    }
+   ]
+  },
+  {
+   "id": "Av3LO2GwpAk",
+   "title": "Squats Part 1: Fold-Ability and Proportions",
+   "channel": "PersonalTrainingdotcom",
+   "thumbnail": "https://i.ytimg.com/vi/Av3LO2GwpAk/hqdefault.jpg",
+   "recommenders": 4,
+   "score": 54.0,
+   "first_seen": "2021-11-27",
+   "subreddits": [
+    "naturalbodybuilding",
+    "Fitness",
+    "weightroom",
+    "xxfitness"
+   ],
+   "comments": [
+    {
+     "text": "I spam this video to people struggling with squats. It was a real eureka thing for me. Having said that, for bodybuilding squats are entirely optional. I do exclusively ssb and walking lunges these days.",
+     "score": 7,
+     "permalink": "https://www.reddit.com/r/naturalbodybuilding/comments/1xj07b3/_/19ruso0k3awaq/"
+    },
+    {
+     "text": "I found this quite helpful",
+     "score": 4,
+     "permalink": "https://www.reddit.com/r/xxfitness/comments/r3cvet/_/hmb434s/"
+    },
+    {
+     "text": "I posted this a couple of days ago but mods took it down and thought it would be better here: 'Body proportions as determinents for lift form/stance/variants - what are some of r/weightroom's insights?' tl;dr this topic has been discussed in good detail about squats and…",
+     "score": 3,
+     "permalink": "https://www.reddit.com/r/weightroom/comments/199i49f/_/kigb7nj/"
+    }
+   ],
+   "timestamps": [],
+   "tags": {
+    "goal": [
+     "strength",
+     "hypertrophy"
+    ],
+    "body": [
+     "lower",
+     "legs"
+    ],
+    "equipment": [],
+    "level": "any",
+    "type": "explainer"
+   },
+   "sources": [
+    {
+     "kind": "comment",
+     "subreddit": "naturalbodybuilding"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "Fitness"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "weightroom"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "xxfitness"
     }
    ]
   },
@@ -20362,6 +20337,86 @@
      "subreddit": "weightroom"
     }
    ]
+  },
+  {
+   "id": "k1luKAS_Xcg",
+   "title": "Find your primal posture and sit without back pain: Esther Gokhale at TEDxStanford",
+   "channel": "TEDx Talks",
+   "thumbnail": "https://i.ytimg.com/vi/k1luKAS_Xcg/hqdefault.jpg",
+   "recommenders": 3,
+   "score": 30.0,
+   "first_seen": "2016-07-26",
+   "subreddits": [],
+   "comments": [
+    {
+     "text": "https://www.youtube.com/watch?v=k1luKAS_Xcg I found this Ted talk helped me with some lower back and leg issues. I don't do exactly what she demonstrates in the video, but I find focusing on the 'tail out' posture helps a lot. Also regular breaks and going for walks.",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=18336159",
+     "site": "news.ycombinator.com"
+    },
+    {
+     "text": "I haven't read all the other comments so not sure if this has been mentioned already. The modern concepts of posture may be wrong. I have a curved butt to shoulder area. It makes me look somewhat duck like. However, I never have any back aches etc. I know of people who are…",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=12167648",
+     "site": "news.ycombinator.com"
+    },
+    {
+     "text": "Physical therapy helps. Check this out https://youtu.be/n9CDhcVTAdc and https://youtu.be/k1luKAS_Xcg (I only started paying attention after my emergency back surgery)",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=49838343",
+     "site": "news.ycombinator.com"
+    }
+   ],
+   "timestamps": [
+    {
+     "t": 224,
+     "label": "",
+     "site": "news.ycombinator.com"
+    }
+   ],
+   "tags": {
+    "goal": [
+     "rehab"
+    ],
+    "body": [],
+    "equipment": [],
+    "level": "any",
+    "type": "tutorial"
+   },
+   "sources": [
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=49838343",
+     "score": null,
+     "needs_llm_check": true
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=18336159",
+     "score": null,
+     "needs_llm_check": true
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=12167648",
+     "score": null,
+     "needs_llm_check": true
+    }
+   ],
+   "source_stats": {
+    "reddit": {
+     "recommenders": 0,
+     "sum_score": 0.0
+    },
+    "hn": {
+     "recommenders": 3,
+     "sum_score": 0.0
+    }
+   },
+   "needs_llm_check": true
   },
   {
    "id": "R9L1J5ZfvaU",
@@ -39405,12 +39460,6 @@
    "subreddits": [],
    "comments": [
     {
-     "text": "A while back someone on HN recommended Sivananda Yoga. The first part of it includes some breathing exercises. I was suffering from repeated flu-like symptoms, sinus, etc since the beginning of this year. I had some difficulty breathing and actually had to get tested for corona…",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=23277157",
-     "site": "news.ycombinator.com"
-    },
-    {
      "text": "Lot of people tend to have respiratory failure before situation gets worrisome and breath exercises are a definite way to help your body do what a ventilator does In yoga asanas, there are few breathing exercises that existed in ancient India and I myself can attest to it that…",
      "score": null,
      "permalink": "https://news.ycombinator.com/item?id=22659990",
@@ -39450,81 +39499,7 @@
     {
      "kind": "hn",
      "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=23277157",
-     "score": null,
-     "needs_llm_check": true
-    },
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
      "url": "https://news.ycombinator.com/item?id=22659990",
-     "score": null,
-     "needs_llm_check": true
-    }
-   ],
-   "source_stats": {
-    "reddit": {
-     "recommenders": 0,
-     "sum_score": 0.0
-    },
-    "hn": {
-     "recommenders": 2,
-     "sum_score": 0.0
-    }
-   },
-   "needs_llm_check": true
-  },
-  {
-   "id": "k1luKAS_Xcg",
-   "title": "Find your primal posture and sit without back pain: Esther Gokhale at TEDxStanford",
-   "channel": "TEDx Talks",
-   "thumbnail": "https://i.ytimg.com/vi/k1luKAS_Xcg/hqdefault.jpg",
-   "recommenders": 2,
-   "score": 20.0,
-   "first_seen": "2016-07-26",
-   "subreddits": [],
-   "comments": [
-    {
-     "text": "I haven't read all the other comments so not sure if this has been mentioned already. The modern concepts of posture may be wrong. I have a curved butt to shoulder area. It makes me look somewhat duck like. However, I never have any back aches etc. I know of people who are…",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=12167648",
-     "site": "news.ycombinator.com"
-    },
-    {
-     "text": "Physical therapy helps. Check this out https://youtu.be/n9CDhcVTAdc and https://youtu.be/k1luKAS_Xcg (I only started paying attention after my emergency back surgery)",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=49838343",
-     "site": "news.ycombinator.com"
-    }
-   ],
-   "timestamps": [
-    {
-     "t": 224,
-     "label": "",
-     "site": "news.ycombinator.com"
-    }
-   ],
-   "tags": {
-    "goal": [
-     "rehab"
-    ],
-    "body": [],
-    "equipment": [],
-    "level": "any",
-    "type": "explainer"
-   },
-   "sources": [
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=49838343",
-     "score": null,
-     "needs_llm_check": true
-    },
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=12167648",
      "score": null,
      "needs_llm_check": true
     }
