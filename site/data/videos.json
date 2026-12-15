@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:12:51Z",
+ "generated_at": "2026-12-15T03:24:26Z",
  "sources": [
   "bodyweightfitness",
   "Fitness",
@@ -1975,8 +1975,8 @@
    "score": 70.0,
    "first_seen": "2021-01-05",
    "subreddits": [
-    "xxfitness",
     "StrongerByScience",
+    "xxfitness",
     "flexibility"
    ],
    "comments": [
@@ -2293,8 +2293,8 @@
    "score": 66.3,
    "first_seen": "2015-07-30",
    "subreddits": [
-    "fitness30plus",
-    "bodyweightfitness"
+    "bodyweightfitness",
+    "fitness30plus"
    ],
    "comments": [
     {
@@ -2530,6 +2530,99 @@
     }
    ],
    "summary": "Explains the slow jogging approach to natural running, covering the science behind it and its benefits for weight loss, health and running performance."
+  },
+  {
+   "id": "Av3LO2GwpAk",
+   "title": "Squats Part 1: Fold-Ability and Proportions",
+   "channel": "PersonalTrainingdotcom",
+   "thumbnail": "https://i.ytimg.com/vi/Av3LO2GwpAk/hqdefault.jpg",
+   "recommenders": 5,
+   "score": 64.0,
+   "first_seen": "2021-11-27",
+   "subreddits": [
+    "naturalbodybuilding",
+    "Fitness",
+    "weightroom",
+    "xxfitness"
+   ],
+   "comments": [
+    {
+     "text": "I spam this video to people struggling with squats. It was a real eureka thing for me. Having said that, for bodybuilding squats are entirely optional. I do exclusively ssb and walking lunges these days.",
+     "score": 7,
+     "permalink": "https://www.reddit.com/r/naturalbodybuilding/comments/1xj07b3/_/19ruso0k3awaq/"
+    },
+    {
+     "text": "I found this quite helpful",
+     "score": 4,
+     "permalink": "https://www.reddit.com/r/xxfitness/comments/r3cvet/_/hmb434s/"
+    },
+    {
+     "text": "I posted this a couple of days ago but mods took it down and thought it would be better here: 'Body proportions as determinents for lift form/stance/variants - what are some of r/weightroom's insights?' tl;dr this topic has been discussed in good detail about squats and…",
+     "score": 3,
+     "permalink": "https://www.reddit.com/r/weightroom/comments/199i49f/_/kigb7nj/"
+    },
+    {
+     "text": "Excellent video that discusses how different body types reflect how you can do squats - https://www.youtube.com/watch?v=Av3LO2GwpAk",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=32191517",
+     "site": "news.ycombinator.com"
+    }
+   ],
+   "timestamps": [],
+   "tags": {
+    "body": [
+     "lower",
+     "legs",
+     "hips"
+    ],
+    "equipment": [
+     "barbell"
+    ],
+    "goal": [
+     "strength",
+     "skill"
+    ],
+    "level": "any",
+    "type": "explainer"
+   },
+   "sources": [
+    {
+     "kind": "comment",
+     "subreddit": "naturalbodybuilding"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "Fitness"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "weightroom"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "xxfitness"
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=32191517",
+     "score": null,
+     "needs_llm_check": true
+    }
+   ],
+   "source_stats": {
+    "reddit": {
+     "recommenders": 4,
+     "sum_score": 15.4,
+     "first_seen": "2021-11-27"
+    },
+    "hn": {
+     "recommenders": 1,
+     "sum_score": 0.0
+    }
+   },
+   "needs_llm_check": false,
+   "summary": "Explains how individual body proportions and hip 'fold-ability' affect squat stance and form, helping lifters who struggle with squatting find a position that suits their build."
   },
   {
    "id": "7FF6VLej_bY",
@@ -3632,74 +3725,6 @@
    "summary": "Alan Thrall explains what to do after a back injury."
   },
   {
-   "id": "Av3LO2GwpAk",
-   "title": "Squats Part 1: Fold-Ability and Proportions",
-   "channel": "PersonalTrainingdotcom",
-   "thumbnail": "https://i.ytimg.com/vi/Av3LO2GwpAk/hqdefault.jpg",
-   "recommenders": 4,
-   "score": 54.0,
-   "first_seen": "2021-11-27",
-   "subreddits": [
-    "naturalbodybuilding",
-    "Fitness",
-    "weightroom",
-    "xxfitness"
-   ],
-   "comments": [
-    {
-     "text": "I spam this video to people struggling with squats. It was a real eureka thing for me. Having said that, for bodybuilding squats are entirely optional. I do exclusively ssb and walking lunges these days.",
-     "score": 7,
-     "permalink": "https://www.reddit.com/r/naturalbodybuilding/comments/1xj07b3/_/19ruso0k3awaq/"
-    },
-    {
-     "text": "I found this quite helpful",
-     "score": 4,
-     "permalink": "https://www.reddit.com/r/xxfitness/comments/r3cvet/_/hmb434s/"
-    },
-    {
-     "text": "I posted this a couple of days ago but mods took it down and thought it would be better here: 'Body proportions as determinents for lift form/stance/variants - what are some of r/weightroom's insights?' tl;dr this topic has been discussed in good detail about squats and…",
-     "score": 3,
-     "permalink": "https://www.reddit.com/r/weightroom/comments/199i49f/_/kigb7nj/"
-    }
-   ],
-   "timestamps": [],
-   "tags": {
-    "body": [
-     "lower",
-     "legs",
-     "hips"
-    ],
-    "equipment": [
-     "barbell"
-    ],
-    "goal": [
-     "strength",
-     "skill"
-    ],
-    "level": "any",
-    "type": "explainer"
-   },
-   "sources": [
-    {
-     "kind": "comment",
-     "subreddit": "naturalbodybuilding"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "Fitness"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "weightroom"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "xxfitness"
-    }
-   ],
-   "summary": "Explains how individual body proportions and hip 'fold-ability' affect squat stance and form, helping lifters who struggle with squatting find a position that suits their build."
-  },
-  {
    "id": "rxD321l2svE",
    "title": "Learning to Bench Press | The Starting Strength Method",
    "channel": "Starting Strength",
@@ -4024,77 +4049,6 @@
    },
    "needs_llm_check": false,
    "summary": "Alan Thrall explains how to squat with both high bar and low bar positions, including bar placement and technique."
-  },
-  {
-   "id": "KTY4V5it-40",
-   "title": "Back Activation | How To Feel Your Lats",
-   "channel": "mountaindog1",
-   "thumbnail": "https://i.ytimg.com/vi/KTY4V5it-40/hqdefault.jpg",
-   "recommenders": 3,
-   "score": 52.6,
-   "first_seen": "2022-09-06",
-   "subreddits": [
-    "weightroom"
-   ],
-   "comments": [
-    {
-     "text": "Oh yeah baby this is my wheelhouse, let’s ride. Creds: April 2022 -> October 2023 (18 months) Back was my second biggest weak point aesthetically besides arms (we’re working on it) for my entire lifting career. Structurally I have good insertions but my lats lacked a lot of…",
-     "score": 89,
-     "permalink": "https://www.reddit.com/r/weightroom/comments/17ap1wa/_/k5mpic3/"
-    },
-    {
-     "text": "It sounds like an activation issue. Have you been active prior to this, like manual labor growing up or anything? Lat activation: All kinds of good back stuff: John Meadows is/was a goldmine of activation and mind muscle connection knowledge, so watch closely. There’s a lot…",
-     "score": 1,
-     "permalink": "https://t-nation.com/t/lower-back-rounding-deadlift/289900/7",
-     "site": "t-nation.com"
-    }
-   ],
-   "timestamps": [],
-   "tags": {
-    "body": [
-     "back"
-    ],
-    "equipment": [],
-    "goal": [
-     "hypertrophy",
-     "skill"
-    ],
-    "level": "any",
-    "type": "tutorial"
-   },
-   "sources": [
-    {
-     "kind": "comment",
-     "subreddit": "weightroom"
-    },
-    {
-     "kind": "forum",
-     "site": "t-nation.com",
-     "url": "https://t-nation.com/t/lower-back-rounding-deadlift/289900/7",
-     "score": 1,
-     "needs_llm_check": false
-    },
-    {
-     "kind": "forum",
-     "site": "t-nation.com",
-     "url": "https://t-nation.com/t/exercises-to-get-lats-firing/279313/7",
-     "score": 1,
-     "needs_llm_check": true
-    }
-   ],
-   "source_stats": {
-    "reddit": {
-     "recommenders": 1,
-     "sum_score": 89.0,
-     "first_seen": "2023-10-20"
-    },
-    "forum": {
-     "recommenders": 2,
-     "sum_score": 1.5
-    }
-   },
-   "needs_llm_check": false,
-   "summary": "Tutorial on back activation and mind-muscle connection, showing how to feel the lats during back training."
   },
   {
    "id": "p2OPUi4xGrM",
@@ -4940,6 +4894,102 @@
     }
    ],
    "summary": "Short tutorial on performing the standing pike stretch to get more out of it."
+  },
+  {
+   "id": "-ZX1QMTdAC4",
+   "title": "Don't Go In the Pain Cave | Feat. Kelly Starrett | Ep. 2 | MobilityWOD",
+   "channel": "The Ready State",
+   "thumbnail": "https://i.ytimg.com/vi/-ZX1QMTdAC4/hqdefault.jpg",
+   "recommenders": 4,
+   "score": 49.7,
+   "first_seen": "2013-08-28",
+   "subreddits": [
+    "flexibility",
+    "bodyweightfitness",
+    "weightroom"
+   ],
+   "comments": [
+    {
+     "text": "Dude u gotta do the couch-stretch. I've started doing it for 2 minutes. TWO MINUTES EACH SIDE. I put a timer on and just DO IT. It's really, really incredible, and much needed. Here you go: http://youtu.be/-ZX1QMTdAC4?t=2m6s",
+     "score": 3,
+     "permalink": "https://www.reddit.com/r/bodyweightfitness/comments/1tj73f/_/ce8yvxn/"
+    },
+    {
+     "text": "See a physio. Stretching MAY cause more problems if your issue is in the joint. What worked for me: Couch stretch for hip flexors and quads Lying glute stretch Squatting adductor stretch Hamstring stretch against wall - you'll probably have to ease into this one as most…",
+     "score": 1,
+     "permalink": "https://www.reddit.com/r/weightroom/comments/1sjus2/_/cdybaiz/"
+    },
+    {
+     "text": "Try the couch stretch, here's a video as well. It hurts...",
+     "score": 1,
+     "permalink": "https://www.reddit.com/r/flexibility/comments/7j3v62/_/dr3i6lt/"
+    },
+    {
+     "text": "If you sit all day the couch stretch [1] helps a lot to undo the shortening in your hip flexors. 2 min a day each side. Really painful if you sit a lot. Kelly Starrett has a lot of great information about mobility. [1]…",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=6291682",
+     "site": "news.ycombinator.com"
+    }
+   ],
+   "timestamps": [
+    {
+     "t": 126,
+     "label": ""
+    },
+    {
+     "t": 140,
+     "label": "Couch stretch"
+    }
+   ],
+   "tags": {
+    "body": [
+     "hips",
+     "legs"
+    ],
+    "equipment": [
+     "none"
+    ],
+    "goal": [
+     "mobility",
+     "rehab"
+    ],
+    "level": "any",
+    "type": "explainer"
+   },
+   "sources": [
+    {
+     "kind": "comment",
+     "subreddit": "flexibility"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "bodyweightfitness"
+    },
+    {
+     "kind": "comment",
+     "subreddit": "weightroom"
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=6291682",
+     "score": null,
+     "needs_llm_check": false
+    }
+   ],
+   "source_stats": {
+    "reddit": {
+     "recommenders": 3,
+     "sum_score": 6.0,
+     "first_seen": "2013-12-10"
+    },
+    "hn": {
+     "recommenders": 1,
+     "sum_score": 0.0
+    }
+   },
+   "needs_llm_check": false,
+   "summary": "Kelly Starrett's MobilityWOD episode on not pushing through the pain cave in mobility work."
   },
   {
    "id": "lshRFK-7QOE",
@@ -5789,6 +5839,70 @@
     }
    ],
    "summary": "Kelly Starrett demonstrates five shoulder mobility stretches from MobilityWOD."
+  },
+  {
+   "id": "KTY4V5it-40",
+   "title": "Back Activation | How To Feel Your Lats",
+   "channel": "mountaindog1",
+   "thumbnail": "https://i.ytimg.com/vi/KTY4V5it-40/hqdefault.jpg",
+   "recommenders": 2,
+   "score": 42.5,
+   "first_seen": "2023-10-20",
+   "subreddits": [
+    "weightroom"
+   ],
+   "comments": [
+    {
+     "text": "Oh yeah baby this is my wheelhouse, let’s ride. Creds: April 2022 -> October 2023 (18 months) Back was my second biggest weak point aesthetically besides arms (we’re working on it) for my entire lifting career. Structurally I have good insertions but my lats lacked a lot of…",
+     "score": 89,
+     "permalink": "https://www.reddit.com/r/weightroom/comments/17ap1wa/_/k5mpic3/"
+    },
+    {
+     "text": "It sounds like an activation issue. Have you been active prior to this, like manual labor growing up or anything? Lat activation: All kinds of good back stuff: John Meadows is/was a goldmine of activation and mind muscle connection knowledge, so watch closely. There’s a lot…",
+     "score": 1,
+     "permalink": "https://t-nation.com/t/lower-back-rounding-deadlift/289900/7",
+     "site": "t-nation.com"
+    }
+   ],
+   "timestamps": [],
+   "tags": {
+    "body": [
+     "back"
+    ],
+    "equipment": [],
+    "goal": [
+     "hypertrophy",
+     "skill"
+    ],
+    "level": "any",
+    "type": "tutorial"
+   },
+   "sources": [
+    {
+     "kind": "comment",
+     "subreddit": "weightroom"
+    },
+    {
+     "kind": "forum",
+     "site": "t-nation.com",
+     "url": "https://t-nation.com/t/lower-back-rounding-deadlift/289900/7",
+     "score": 1,
+     "needs_llm_check": false
+    }
+   ],
+   "source_stats": {
+    "reddit": {
+     "recommenders": 1,
+     "sum_score": 89.0,
+     "first_seen": "2023-10-20"
+    },
+    "forum": {
+     "recommenders": 1,
+     "sum_score": 0.5
+    }
+   },
+   "needs_llm_check": false,
+   "summary": "Tutorial on back activation and mind-muscle connection, showing how to feel the lats during back training."
   },
   {
    "id": "w9Mu-azxol8",
@@ -15134,77 +15248,6 @@
     }
    ],
    "summary": "Emmet Louis demonstrates using horse stance as a way to work on flexibility and strength for side splits."
-  },
-  {
-   "id": "-ZX1QMTdAC4",
-   "title": "Don't Go In the Pain Cave | Feat. Kelly Starrett | Ep. 2 | MobilityWOD",
-   "channel": "The Ready State",
-   "thumbnail": "https://i.ytimg.com/vi/-ZX1QMTdAC4/hqdefault.jpg",
-   "recommenders": 3,
-   "score": 39.7,
-   "first_seen": "2013-12-10",
-   "subreddits": [
-    "flexibility",
-    "bodyweightfitness",
-    "weightroom"
-   ],
-   "comments": [
-    {
-     "text": "Dude u gotta do the couch-stretch. I've started doing it for 2 minutes. TWO MINUTES EACH SIDE. I put a timer on and just DO IT. It's really, really incredible, and much needed. Here you go: http://youtu.be/-ZX1QMTdAC4?t=2m6s",
-     "score": 3,
-     "permalink": "https://www.reddit.com/r/bodyweightfitness/comments/1tj73f/_/ce8yvxn/"
-    },
-    {
-     "text": "See a physio. Stretching MAY cause more problems if your issue is in the joint. What worked for me: Couch stretch for hip flexors and quads Lying glute stretch Squatting adductor stretch Hamstring stretch against wall - you'll probably have to ease into this one as most…",
-     "score": 1,
-     "permalink": "https://www.reddit.com/r/weightroom/comments/1sjus2/_/cdybaiz/"
-    },
-    {
-     "text": "Try the couch stretch, here's a video as well. It hurts...",
-     "score": 1,
-     "permalink": "https://www.reddit.com/r/flexibility/comments/7j3v62/_/dr3i6lt/"
-    }
-   ],
-   "timestamps": [
-    {
-     "t": 126,
-     "label": ""
-    },
-    {
-     "t": 140,
-     "label": "Couch stretch"
-    }
-   ],
-   "tags": {
-    "body": [
-     "hips",
-     "legs"
-    ],
-    "equipment": [
-     "none"
-    ],
-    "goal": [
-     "mobility",
-     "rehab"
-    ],
-    "level": "any",
-    "type": "explainer"
-   },
-   "sources": [
-    {
-     "kind": "comment",
-     "subreddit": "flexibility"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "bodyweightfitness"
-    },
-    {
-     "kind": "comment",
-     "subreddit": "weightroom"
-    }
-   ],
-   "summary": "Kelly Starrett's MobilityWOD episode on not pushing through the pain cave in mobility work."
   },
   {
    "id": "C89EKtI8a3o",
@@ -30224,6 +30267,89 @@
    "summary": "Steven Low discusses how to structure a training routine for long-term health and longevity."
   },
   {
+   "id": "2PdJFbjWHEU",
+   "title": "Paleo Diet & Strength Training Biochemistry | Doug McGuff M.D. | Full Length HD",
+   "channel": "21 Studios",
+   "thumbnail": "https://i.ytimg.com/vi/2PdJFbjWHEU/hqdefault.jpg",
+   "recommenders": 2,
+   "score": 20.0,
+   "first_seen": "2016-09-08",
+   "subreddits": [],
+   "comments": [
+    {
+     "text": "If you want to do Super Slow, great, but that is the original HIT, High Intensity (Strength) Training from Arthur Jones of Nautilus fame. I just went to YouTube and searched for HIIT. I don't see any videos of \"moving slowly with form\" (which is exactly what Super Slow is built…",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=48738622",
+     "site": "news.ycombinator.com"
+    },
+    {
+     "text": "Julian Shapiro, YCombinator alum, has a very nice guide to building muscle.[0] The gateway drug to the HIT tradition, which began with genius Arthur Jones and Nautilus in the early 1970s, is this video presentation by Doug McGuff[1], author of Body by Science[2]. Whether you…",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=29405286",
+     "site": "news.ycombinator.com"
+    },
+    {
+     "text": "It's surprising that no one has mentioned Body by Science[1], SuperSlow from Ken Hutchins, Arthur Jones and Nautilus, and other research based programs from the last forty years. Free weights can be very dangerous as you approach muscle failure, and all sorts of momentum…",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=14539640",
+     "site": "news.ycombinator.com"
+    }
+   ],
+   "timestamps": [],
+   "tags": {
+    "goal": [
+     "strength",
+     "fat-loss",
+     "hypertrophy"
+    ],
+    "body": [],
+    "equipment": [],
+    "level": "any",
+    "type": "tutorial"
+   },
+   "sources": [
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=48738622",
+     "score": null,
+     "needs_llm_check": true
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=29405286",
+     "score": null,
+     "needs_llm_check": true
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=14539640",
+     "score": null,
+     "needs_llm_check": true
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=12453587",
+     "score": null,
+     "needs_llm_check": true
+    }
+   ],
+   "source_stats": {
+    "reddit": {
+     "recommenders": 0,
+     "sum_score": 0.0
+    },
+    "hn": {
+     "recommenders": 2,
+     "sum_score": 0.0
+    }
+   },
+   "needs_llm_check": true
+  },
+  {
    "id": "DWmGArQBtFI",
    "title": "How to Fix “Low Back” Pain (INSTANTLY!)",
    "channel": "ATHLEAN-X™",
@@ -30291,75 +30417,6 @@
    },
    "needs_llm_check": false,
    "summary": "ATHLEAN-X video on relieving low back pain."
-  },
-  {
-   "id": "FTV6UCh-yhs",
-   "title": "Exercises to correct Hunchback Posture, Kyphosis and forward head carriage",
-   "channel": "Mike Brett",
-   "thumbnail": "https://i.ytimg.com/vi/FTV6UCh-yhs/hqdefault.jpg",
-   "recommenders": 2,
-   "score": 20.0,
-   "first_seen": "2015-10-13",
-   "subreddits": [],
-   "comments": [
-    {
-     "text": "Skateboarding, walking, stretching, daily push ups. Also these back stretches at least a few times a week. They help with preventing hunchback from sitting in a chair on a computer all day. https://www.youtube.com/watch?v=FTV6UCh-yhs",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=15605396",
-     "site": "news.ycombinator.com"
-    },
-    {
-     "text": "I've got my monitors on 2 boxes adding about 6 inches each to their height. When I first started looking up to use them it was so uncomfortable and distracting that I could not work. I kept at it though and I find my posture has improved and the thought of going back is now…",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=10380739",
-     "site": "news.ycombinator.com"
-    }
-   ],
-   "timestamps": [],
-   "tags": {
-    "body": [
-     "back",
-     "neck",
-     "shoulders"
-    ],
-    "equipment": [
-     "none"
-    ],
-    "goal": [
-     "rehab",
-     "mobility"
-    ],
-    "level": "any",
-    "type": "tutorial"
-   },
-   "sources": [
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=15605396",
-     "score": null,
-     "needs_llm_check": false
-    },
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=10380739",
-     "score": null,
-     "needs_llm_check": false
-    }
-   ],
-   "source_stats": {
-    "reddit": {
-     "recommenders": 0,
-     "sum_score": 0.0
-    },
-    "hn": {
-     "recommenders": 2,
-     "sum_score": 0.0
-    }
-   },
-   "needs_llm_check": false,
-   "summary": "Demonstrates exercises and stretches aimed at correcting hunchback posture, kyphosis and forward head carriage, recommended for people who sit at a computer all day."
   },
   {
    "id": "K4dmZ5_n6uU",
@@ -30433,75 +30490,6 @@
    },
    "needs_llm_check": false,
    "summary": "A short neck mobility drill of about three minutes."
-  },
-  {
-   "id": "LT_dFRnmdGs",
-   "title": "Exercise to improve hunchback posture   forward head carriage correction",
-   "channel": "rekrain",
-   "thumbnail": "https://i.ytimg.com/vi/LT_dFRnmdGs/hqdefault.jpg",
-   "recommenders": 2,
-   "score": 20.0,
-   "first_seen": "2015-05-01",
-   "subreddits": [],
-   "comments": [
-    {
-     "text": "I've been doing this and it's really helped with pain in my back/neck, while improving my posture: https://www.youtube.com/watch?v=LT_dFRnmdGs",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=12832833",
-     "site": "news.ycombinator.com"
-    },
-    {
-     "text": "This video[1] shows some simple exercises that target posture. YMMV but it seemed to help me. [1] https://youtu.be/LT_dFRnmdGs",
-     "score": null,
-     "permalink": "https://news.ycombinator.com/item?id=9472017",
-     "site": "news.ycombinator.com"
-    }
-   ],
-   "timestamps": [],
-   "tags": {
-    "body": [
-     "neck",
-     "back",
-     "upper"
-    ],
-    "equipment": [
-     "none"
-    ],
-    "goal": [
-     "rehab",
-     "mobility"
-    ],
-    "level": "any",
-    "type": "tutorial"
-   },
-   "sources": [
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=12832833",
-     "score": null,
-     "needs_llm_check": false
-    },
-    {
-     "kind": "hn",
-     "site": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=9472017",
-     "score": null,
-     "needs_llm_check": false
-    }
-   ],
-   "source_stats": {
-    "reddit": {
-     "recommenders": 0,
-     "sum_score": 0.0
-    },
-    "hn": {
-     "recommenders": 2,
-     "sum_score": 0.0
-    }
-   },
-   "needs_llm_check": false,
-   "summary": "Simple exercises aimed at correcting hunchback posture and forward head carriage."
   },
   {
    "id": "QhVC_AnZYYM",
@@ -30694,6 +30682,12 @@
    "subreddits": [],
    "comments": [
     {
+     "text": "A while back someone on HN recommended Sivananda Yoga. The first part of it includes some breathing exercises. I was suffering from repeated flu-like symptoms, sinus, etc since the beginning of this year. I had some difficulty breathing and actually had to get tested for corona…",
+     "score": null,
+     "permalink": "https://news.ycombinator.com/item?id=23277157",
+     "site": "news.ycombinator.com"
+    },
+    {
      "text": "Lot of people tend to have respiratory failure before situation gets worrisome and breath exercises are a definite way to help your body do what a ventilator does In yoga asanas, there are few breathing exercises that existed in ancient India and I myself can attest to it that…",
      "score": null,
      "permalink": "https://news.ycombinator.com/item?id=22659990",
@@ -30732,6 +30726,13 @@
      "kind": "hn",
      "site": "news.ycombinator.com",
      "url": "https://news.ycombinator.com/item?id=23980358",
+     "score": null,
+     "needs_llm_check": false
+    },
+    {
+     "kind": "hn",
+     "site": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=23277157",
      "score": null,
      "needs_llm_check": false
     },
